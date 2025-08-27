@@ -1,0 +1,6 @@
+need mobile unique use uniquw:true
+address = [addressSchema]
+all this in userschema
+make a payment addressSchema
+need to save credit card details :[{}] now can store multiple data as an array
+and then in userSchemas in payement we can straight away store the array payment which have credit and debit card details
